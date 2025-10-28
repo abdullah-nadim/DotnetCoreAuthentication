@@ -1,0 +1,15 @@
+@{
+    ViewData["Title"] = "Admin";
+}
+
+<div class="container">
+    <h2 class="mb-3">Admin Area</h2>
+    <p>If you can see this, you're authenticated as an Admin.</p>
+    <pre class="bg-light p-3"><code>Claims:
+@foreach (var c in User.Claims) {
+@($"{c.Type}: {c.Value}\n")
+}
+    </code></pre>
+</div>
+
+

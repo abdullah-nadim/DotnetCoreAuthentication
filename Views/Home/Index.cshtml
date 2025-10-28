@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p class="mb-4">Simple demo for cookie + JWT auth without Identity.</p>
+    <div class="d-flex gap-2 justify-content-center">
+        <a class="btn btn-primary" asp-controller="Account" asp-action="Login">Login</a>
+        <a class="btn btn-outline-secondary" asp-controller="Home" asp-action="Dashboard">Dashboard (auth)</a>
+        <a class="btn btn-outline-danger" asp-controller="Home" asp-action="Admin">Admin (Admin role)</a>
+    </div>
+</div>
